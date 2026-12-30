@@ -7,11 +7,21 @@ from random import Random
 from time import perf_counter
 
 from .benchmark_validation import INPUT, checks_for, index_pairs, peak_mib, walk_check
-from .benchmark_validation_backends import CASES, SQL_OPEN
 from .improvement_analysis import load, save, summarize
 from .pgs import load_schema
 from .profile_brc import EXPORT_TYPE_HINTS, project
 from .relations import profile
+
+
+CASES = {
+    "pole": "FamilyRelType",
+    "mb6": "SynapseToType",
+    "owl2bench": "Edge_ACA_sharesCourseWith",
+    "icij": "OfficerOfType",
+}
+
+SQL_OPEN = """SELECT 1 FROM pairs a JOIN pairs b ON a.y=b.x
+              WHERE NOT EXISTS (SELECT 1 FROM pairs c WHERE c.x=a.x AND c.y=b.y)"""
 
 
 def samples(tasks, reps, warmups):

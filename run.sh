@@ -9,7 +9,6 @@ case "${1:-}" in
   profiles)
     ./profiles.sh "$out"
     module reproduce_comparisons "$out/profiles" > "$out/comparison.json"
-    module measure_cooccurrence "$out/profiles" "$out/cooccurrence.json"
     module plot_evaluation "$out/profiles" --output-dir "$out/figures"
     module review_checks "$out"
     ;;
@@ -39,7 +38,7 @@ case "${1:-}" in
       ds=$(basename "$f" .json)
       module benchmark_validation "$ds" > "$out/validation/$ds.json"
     done
-    module plot_validation_runtime "$out/validation" "$out/figures/runtime.pdf" --counts
+    module plot_validation_runtime "$out/validation" "$out/figures/runtime.pdf" --tests TRA ANT --row-height 1.5 --counts
     module improvement_performance scaling "$out"
     module plot_improvement_scaling "$out/scaling/series.json" "$out/figures/scaling.pdf"
     module improvement_updates "$out" multiplicity

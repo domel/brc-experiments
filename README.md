@@ -62,7 +62,6 @@ The 213 passing checks describe these exports. Some declarations were chosen aft
 - `results/profiles/` holds one report per graph. The baseline compares the deterministic fields listed in `fingerprint` in [improvement_analysis.py](experiments/improvement_analysis.py) with [reference.json](experiments/reference.json). That file also records the documented basis for declarations. Missing information remains null in the provenance report.
 - `results/endpoint-guarantees.json` compares the original declarations with equivalent plans. Combining global minimization with endpoint checks leaves 133 conditions.
 - `results/observed-implications.json` compares implications observed in the exports with those valid on all finite relations.
-- `results/cooccurrence.json` gives the counts, support, Jaccard index and pointwise mutual information for every pair of properties in each graph.
 - `results/checks/` includes the WordNet normalization analysis. The profile plots appear in `results/figures/`.
 
 ## Run individual experiments
