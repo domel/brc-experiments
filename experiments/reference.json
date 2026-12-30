@@ -1,0 +1,423 @@
+{
+  "basis": {
+    "cord19": {
+      "ABSTRACTCOLLECTION_HAS_ABSTRACT_TYPE": {
+        "ASM": "structure"
+      },
+      "ABSTRACT_HAS_CITATION_TYPE": {
+        "ASM": "structure"
+      },
+      "AFFILIATION_HAS_LOCATION_TYPE": {
+        "ASM": "structure"
+      },
+      "AUTHORCOLLECTION_HAS_AUTHOR_TYPE": {
+        "ASM": "structure"
+      },
+      "AUTHOR_HAS_AFFILIATION_TYPE": {
+        "ASM": "structure"
+      },
+      "BODYTEXTCOLLECTION_HAS_BODYTEXT_TYPE": {
+        "ASM": "structure"
+      },
+      "BODYTEXT_HAS_CITATION_TYPE": {
+        "ASM": "structure"
+      },
+      "PAPER_HAS_ABSTRACTCOLLECTION_TYPE": {
+        "ASM": "structure"
+      },
+      "PAPER_HAS_AUTHORCOLLECTION_TYPE": {
+        "ASM": "structure"
+      },
+      "PAPER_HAS_BODYTEXTCOLLECTION_TYPE": {
+        "ASM": "structure"
+      },
+      "PAPER_HAS_JOURNAL_TYPE": {
+        "ASM": "structure"
+      },
+      "PAPER_HAS_LICENSE_TYPE": {
+        "ASM": "structure"
+      },
+      "PAPER_HAS_PAPERID_TYPE": {
+        "ASM": "structure"
+      },
+      "PAPER_HAS_REFERENCECOLLECTION_TYPE": {
+        "ASM": "structure"
+      },
+      "PAPER_HAS_SOURCE_TYPE": {
+        "ASM": "structure"
+      },
+      "REFERENCECOLLECTION_HAS_REFERENCE_TYPE": {
+        "ASM": "structure"
+      }
+    },
+    "fib25": {
+      "CONTAINS_TYPE": {
+        "ACC": "model",
+        "ANT": "model"
+      },
+      "SYNAPSES_TO_TYPE": {
+        "ANT": "model",
+        "ASM": "model",
+        "TRA": "model"
+      }
+    },
+    "hetio": {
+      "associatesType": {
+        "ASM": "structure"
+      },
+      "bindsType": {
+        "ASM": "structure"
+      },
+      "causesType": {
+        "ASM": "structure"
+      },
+      "covariesType": {
+        "ANS": "storage",
+        "IRF": "storage"
+      },
+      "downregulatesType": {
+        "ASM": "structure"
+      },
+      "expressesType": {
+        "ASM": "structure"
+      },
+      "includesType": {
+        "ASM": "structure"
+      },
+      "interactsType": {
+        "ANS": "storage",
+        "IRF": "storage"
+      },
+      "localizesType": {
+        "ASM": "structure"
+      },
+      "palliatesType": {
+        "ASM": "structure"
+      },
+      "participatesType": {
+        "ASM": "structure"
+      },
+      "presentsType": {
+        "ASM": "structure"
+      },
+      "regulatesType": {
+        "IRF": "storage"
+      },
+      "resemblesType": {
+        "ANS": "storage",
+        "IRF": "storage"
+      },
+      "treatsType": {
+        "ASM": "structure"
+      },
+      "upregulatesType": {
+        "ASM": "structure"
+      }
+    },
+    "icij": {
+      "ConnectedToType": {
+        "ASM": "structure"
+      },
+      "IntermediaryOfType": {
+        "ASM": "structure"
+      },
+      "ProbablySameOfficerAsType": {
+        "IRF": "model"
+      },
+      "SameAddressAsType": {
+        "IRF": "model"
+      },
+      "SameAsType": {
+        "IRF": "model"
+      },
+      "SameCompanyAsType": {
+        "IRF": "model"
+      },
+      "SameIdAsType": {
+        "REF": "model",
+        "SYM": "model"
+      },
+      "SameIntermediaryAsType": {
+        "IRF": "model"
+      },
+      "SameNameAsType": {
+        "IRF": "model"
+      },
+      "SimilarCompanyAsType": {
+        "IRF": "model"
+      },
+      "SimilarType": {
+        "IRF": "model"
+      }
+    },
+    "mb6": {
+      "ContainsType": {
+        "ACC": "model",
+        "ANT": "model"
+      },
+      "SynapseToType": {
+        "ANT": "model",
+        "ASM": "model",
+        "TRA": "model"
+      }
+    },
+    "pole": {
+      "CalledType": {
+        "ASM": "structure"
+      },
+      "CallerType": {
+        "ASM": "structure"
+      },
+      "CurrentAddressType": {
+        "ASM": "structure"
+      },
+      "FamilyRelType": {
+        "IRF": "model"
+      },
+      "HasEmailType": {
+        "ASM": "structure"
+      },
+      "HasPhoneType": {
+        "ASM": "structure"
+      },
+      "HasPostcodeType": {
+        "ASM": "structure"
+      },
+      "InvestigatedByType": {
+        "ASM": "structure"
+      },
+      "InvolvedInType": {
+        "ASM": "structure"
+      },
+      "KnowsLWType": {
+        "IRF": "model"
+      },
+      "KnowsPhoneType": {
+        "IRF": "model"
+      },
+      "KnowsType": {
+        "IRF": "model"
+      },
+      "LocationInAreaType": {
+        "ASM": "structure"
+      },
+      "OccuredAtType": {
+        "ASM": "structure"
+      },
+      "PartyToType": {
+        "ASM": "structure"
+      },
+      "PostcodeInAreaType": {
+        "ASM": "structure"
+      }
+    },
+    "starwars": {
+      "AppearedInType": {
+        "ASM": "structure"
+      },
+      "HomeworldType": {
+        "ASM": "structure"
+      },
+      "OfType": {
+        "ASM": "structure"
+      },
+      "PilotType": {
+        "ASM": "structure"
+      }
+    },
+    "twitch": {
+      "ChatterType": {
+        "IRF": "model"
+      },
+      "HasLanguageType": {
+        "ASM": "structure"
+      },
+      "HasTeamType": {
+        "ASM": "structure"
+      },
+      "ModeratorType": {
+        "IRF": "model"
+      },
+      "PlaysType": {
+        "ASM": "structure"
+      },
+      "VipType": {
+        "IRF": "model"
+      }
+    },
+    "wordnet": {
+      "ActionType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "AgentType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "BeneficiaryType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "CauseType": {
+        "ASM": "model"
+      },
+      "CreatorType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "DerivationType": {
+        "NTR": "storage"
+      },
+      "DomainCategoryType": {
+        "ACC": "model",
+        "ASM": "model"
+      },
+      "DomainMemberCategoryType": {
+        "ACC": "model",
+        "ASM": "model"
+      },
+      "DomainMemberRegionType": {
+        "ANT": "storage",
+        "ASM": "storage",
+        "TRA": "storage"
+      },
+      "DomainMemberUsageType": {
+        "ANT": "storage",
+        "ASM": "storage",
+        "TRA": "storage"
+      },
+      "DomainRegionType": {
+        "ANT": "storage",
+        "ASM": "storage",
+        "TRA": "storage"
+      },
+      "DomainUsageType": {
+        "ANT": "storage",
+        "ASM": "storage",
+        "TRA": "storage"
+      },
+      "EntailType": {
+        "ACC": "model",
+        "IRF": "model"
+      },
+      "ExperiencerType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "GoalType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "HyponymType": {
+        "ACC": "storage",
+        "NTR": "storage"
+      },
+      "InstanceHypernymType": {
+        "ANT": "model",
+        "ASM": "model",
+        "TRA": "model"
+      },
+      "InstanceHyponymType": {
+        "ANT": "model",
+        "ASM": "model",
+        "TRA": "model"
+      },
+      "InstrumentType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "LexicalDomainType": {
+        "ANT": "model",
+        "ASM": "model",
+        "TRA": "model"
+      },
+      "LocationType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "MemberHolonymType": {
+        "ACC": "model"
+      },
+      "MemberMeronymType": {
+        "ACC": "model"
+      },
+      "PartHolonymType": {
+        "ACC": "model"
+      },
+      "PartMeronymType": {
+        "ACC": "model"
+      },
+      "ParticipleType": {
+        "ANT": "source",
+        "ASM": "source",
+        "TRA": "source"
+      },
+      "PatientType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "PertainymType": {
+        "IRF": "model"
+      },
+      "ProductType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "ResultType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "SimilarType": {
+        "ANT": "model and source",
+        "IRF": "model and source",
+        "SYM": "model and source"
+      },
+      "SubstanceHolonymType": {
+        "ACC": "model"
+      },
+      "SubstanceMeronymType": {
+        "ACC": "model"
+      },
+      "SynsetMemberType": {
+        "ANT": "model",
+        "ASM": "model",
+        "TRA": "model"
+      },
+      "ThemeType": {
+        "ANT": "storage",
+        "IRF": "storage",
+        "TRA": "storage"
+      },
+      "VerbGroupType": {
+        "IRF": "storage and source",
+        "NTR": "storage and source",
+        "SYM": "storage and source"
+      }
+    }
+  },
+  "digests": {
+    "cidoc-crm": "701608c0751145474b8ea6cc8b29fdb4f9fba45d4ac5c37098c436458f9a41b1",
+    "cord19": "90df386acf3e9755ff6fa7babee4f25431c995f227833b93818d418b94ce829f",
+    "fib25": "f1d1e5e94cc4f989f29f2e097607fac476631781c01fb4efb179a56b264d92b5",
+    "hetio": "5fd201e80c6efb484dd0fd7dbcf989ac3402fcebb0c804059be7f630482e5b11",
+    "icij": "5d7516181fe1c2530843426771b1f4832029995ef0cd147dc51f8efe09648f82",
+    "mb6": "20ba67327648c2f677cf461fdf4c5f382ace8c6fec05e66616484d4a5c8f95e5",
+    "owl2bench": "5d08b99cabf21c34c7342ccdb4cde4da1b3b4150e3c72acc3feeb2eac9824e26",
+    "pole": "be6dd7a5836ed2d4e5387964f8e6631ed3bc659be81e9514157223fb19f339de",
+    "pygraft": "40e6259d02ef3543e9304465f378c70d9a880567c2686898a90a42bac335948c",
+    "starwars": "d43f08a905c8ff1a8a011768a09cce12c54275bf697b3e4ffc0a0eb4c8137e7b",
+    "twitch": "bcb40cb9f19cdc9200a0f5f4415524079731c9dd7184768700d8d0c8acb59c18",
+    "wordnet": "f7373eb8807056004d48f73613b78091c20d99b2df8e9d19da838605e485392e"
+  }
+}
